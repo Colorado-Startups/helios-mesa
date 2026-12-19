@@ -4,7 +4,7 @@ Instructions for every coding agent in this repository. They bind agents exactly
 
 | Topic | Rule |
 | --- | --- |
-| What this repo is | `Colorado-Startups/helios-mesa`, the Colorado Startups region for Grand Junction, Fruita, Palisade, and the Western Slope, holding regional substance and anchors for [heliosmesa.co](https://heliosmesa.co) (live site and `/mcp` build from `Colorado-Startups/website`) |
+| What this repo is | `Colorado-Startups/helios-mesa`, the Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope (`86 sq mi`, `11`-road solar, energy, thermal geo-exchange, and clean tech corridor), holding regional substance and anchors for [heliosmesa.co](https://heliosmesa.co) (live site and `/mcp` build from `Colorado-Startups/website`) |
 | Core and nearby places | Core cities: `Grand Junction`, `Fruita`, and `Palisade`. Nearby: `Clifton`, `Orchard Mesa`, `Redlands`, `Loma`, `Rifle`, `Delta`, `Montrose`, `Glenwood Springs`, `Parachute`, `Silt` |
 | Next work | [Board #50](https://github.com/orgs/Colorado-Startups/projects/50). Bugs and quick fixes are issues; larger work is tracked as board items |
 | Visual system | Light-only Brand v5.0.0-rc.3 Prism palette (`#71BFFF` bluebird fill, `#0568A4` ink, `#EBF5FE` ground) with `#001970` navy floor |
