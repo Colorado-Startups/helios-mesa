@@ -1,0 +1,56 @@
+name: ci
+
+# Calls Bastion's CI standard (SoulCraft-Org/bastion) at v7.2.0.
+# The required checks on main are ci / ci-ok and DCO.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    uses: SoulCraft-Org/bastion/.github/workflows/ci-standard.yml@0719662ec0229ad14c8d1aca4a5f2dfd4c954abf # v7.2.0
+    with:
+      paths: |
+        **/*.md
+        **/*.json
+        .github/**
+        data/**
+      short: |
+        python3 - <<'PY'
+        import json
+        import pathlib
+        import subprocess
+        import sys
+
+        files = subprocess.check_output(["git", "ls-files", "-z"], text=False).split(b"\0")
+        paths = [pathlib.Path(p.decode("utf-8")) for p in files if p]
+        errors = []
+        dash_suffixes = (".md", ".yml", ".yaml", ".json", ".geojson", ".astro", ".ts", ".js", ".mjs", ".css")
+
+        for path in paths:
+            if path.suffix in dash_suffixes:
+                text = path.read_text(encoding="utf-8")
+                if "\u2014" in text:
+                    errors.append(f"{path}: contains em dash")
+                if "\u2013" in text:
+                    errors.append(f"{path}: contains en dash")
+            if path.suffix in (".json", ".geojson"):
+                try:
+                    json.loads(path.read_text(encoding="utf-8"))
+                except json.JSONDecodeError as exc:
+                    errors.append(f"{path}: invalid JSON: {exc}")
+
+        if errors:
+            print("\n".join(errors), file=sys.stderr)
+            sys.exit(1)
+
+        print(f"Checked {len(paths)} tracked files (dashes=0, json=ok).")
+        PY
