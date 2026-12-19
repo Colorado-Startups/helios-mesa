@@ -1,6 +1,6 @@
 # Helios Mesa
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/951245d3da9576044280c21a931d284caac88baf/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
 
 The Colorado Startups region for Grand Junction, Fruita, Palisade, and the Western Slope.
 
@@ -10,7 +10,7 @@ The Colorado Startups region for Grand Junction, Fruita, Palisade, and the Weste
 
 | Metric | Value | Link |
 | --- | --- | --- |
-| Footprint | Under 100 sq mi loop around Grand Junction, Fruita, and Palisade (live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/helios-mesa/](https://coloradostartups.org/regions/helios-mesa/) |
+| Footprint | 71 sq mi (0.75x Silicon Valley, 20.5 mi span, 8 roads; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/helios-mesa/](https://coloradostartups.org/regions/helios-mesa/) |
 | Core cities | Grand Junction, Fruita, Palisade | [Map view](https://heliosmesa.co/map/) |
 | Corridor and nearby | Clifton, Orchard Mesa, Redlands, Loma, Rifle, Delta, Montrose, Glenwood Springs, Parachute, Silt | [Board #50](https://github.com/orgs/Colorado-Startups/projects/50) |
 | Website | `heliosmesa.co` | [https://heliosmesa.co](https://heliosmesa.co) |
@@ -24,7 +24,7 @@ The Colorado Startups region for Grand Junction, Fruita, Palisade, and the Weste
 
 ```mermaid
 flowchart LR
-  TM["Colorado-Startups/helios-mesa<br/>Doctrine &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/helios-mesa/"]
+  HM["Colorado-Startups/helios-mesa<br/>Doctrine &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/helios-mesa/"]
   Hubs["6 Data Hubs + D1"] --> Web
   Web --> CI["deploy-gate + Workers"]
   CI --> SITE["heliosmesa.co + /mcp"]
