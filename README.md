@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Colorado-Startups/brand/951245d3da9576044280c21a931d284caac88baf/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
 
-The Colorado Startups region for Grand Junction, Fruita, Palisade, and the Western Slope.
+The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope: connecting solar, sun, energy, thermal geo-exchange networks, and clean tech founders across the Grand Valley.
 
 [![Map of Helios Mesa](https://coloradostartups.org/maps/helios-mesa.svg)](https://coloradostartups.org/regions/helios-mesa/)
 
@@ -10,7 +10,7 @@ The Colorado Startups region for Grand Junction, Fruita, Palisade, and the Weste
 
 | Metric | Value | Link |
 | --- | --- | --- |
-| Footprint | 71 sq mi (0.75x Silicon Valley, 20.5 mi span, 8 roads; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/helios-mesa/](https://coloradostartups.org/regions/helios-mesa/) |
+| Footprint | 86 sq mi (0.91x Silicon Valley, 30.2 mi span, 11 roads; Mack to Palisade and Whitewater; live in `coloradostartups.org/data/regions.json`) | [coloradostartups.org/regions/helios-mesa/](https://coloradostartups.org/regions/helios-mesa/) |
 | Core cities | Grand Junction, Fruita, Palisade | [Map view](https://heliosmesa.co/map/) |
 | Corridor and nearby | Clifton, Orchard Mesa, Redlands, Loma, Rifle, Delta, Montrose, Glenwood Springs, Parachute, Silt | [Board #50](https://github.com/orgs/Colorado-Startups/projects/50) |
 | Website | `heliosmesa.co` | [https://heliosmesa.co](https://heliosmesa.co) |
