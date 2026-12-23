@@ -1,6 +1,6 @@
 # Helios Mesa
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/951245d3da9576044280c21a931d284caac88baf/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.7.0/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
 
 The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope: connecting solar, sun, energy, thermal geo-exchange networks, and clean tech founders across the Grand Valley.
 
