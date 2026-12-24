@@ -1,6 +1,6 @@
 # Helios Mesa
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.7.0/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/helios-mesa-512.png" alt="Helios Mesa crest" width="72">
 
 The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewater, and the Western Slope: connecting solar, sun, energy, thermal geo-exchange networks, and clean tech founders across the Grand Valley.
 
@@ -17,7 +17,8 @@ The Colorado Startups region for Grand Junction, Fruita, Palisade, Mack, Whitewa
 | Site runtime | Shared `@cs/region` compiler | [website/sites/helios-mesa](https://github.com/Colorado-Startups/website/tree/main/sites/helios-mesa) |
 | MCP endpoint | `/mcp` (Streamable HTTP) | [https://heliosmesa.co/ai/](https://heliosmesa.co/ai/) |
 | Project board | Board #50 | [Colorado Startups Project #50](https://github.com/orgs/Colorado-Startups/projects/50) |
-| Prism palette | Light-only `#71BFFF` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
+| Prism palette | Light-only Brand v5.10.0 `#71BFFF` + `#001970` navy floor | [Brand guide](https://colorado-startups.github.io/brand/) |
+| Hero Agents | Colorado Startups keepers and Colympus teammates on `heliosmesa.co` are Hero Agents powered by AI and run by Colorado Startups, with human review | [`brand@v5.10.0` (Decision 147)](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0) |
 | License | `CC0-1.0` | [LICENSE](LICENSE) |
 
 ## Data and site pipeline
